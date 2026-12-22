@@ -72,5 +72,4 @@ jobs:
         with:
           name: kalkulator-3d-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-fou
-          nd: error
+          if-no-files-found: error
